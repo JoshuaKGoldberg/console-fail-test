@@ -48,7 +48,7 @@
 		"@types/node": "26.6.5",
 		"@vitest/coverage-v8": "5.1.0",
 		"@vitest/eslint-plugin": "1.6.1",
-		"cspell": "10.6.0",
+		"cspell": "10.7.0",
 		"eslint": "10.16.0",
 		"eslint-plugin-jsdoc": "65.6.0",
 		"eslint-plugin-jsonc": "3.4.0",
