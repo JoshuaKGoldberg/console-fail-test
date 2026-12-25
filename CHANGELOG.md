@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.11.1](https://github.com/JoshuaKGoldberg/console-fail-test/compare/0.11.0...0.11.1) (2026-12-25)
+
+### Bug Fixes
+
+- pass Vitest spy calls through to the original console method ([#1450](https://github.com/JoshuaKGoldberg/console-fail-test/issues/1450)) ([fa7f406](https://github.com/JoshuaKGoldberg/console-fail-test/commit/fa7f406661f6c6e8ee9fbf8996e9f5be4d5b38f9)), closes [#1448](https://github.com/JoshuaKGoldberg/console-fail-test/issues/1448)
+
 ## [0.11.0](https://github.com/JoshuaKGoldberg/console-fail-test/compare/0.9.0...0.11.0) (2026-12-25)
 
 ### Features
