@@ -6,6 +6,7 @@ describe(formatComplaintCall, () => {
 	it.each([
 		[[false], "false"],
 		[[true], "true"],
+		[[undefined], '"undefined"'],
 		[[{}], "{}"],
 		[[{ inner: {} }], '{"inner":{}}'],
 		[

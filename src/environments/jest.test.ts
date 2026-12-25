@@ -1,4 +1,4 @@
-import { describe, expect, test, vi } from "vitest";
+import { describe, expect, it, test, vi } from "vitest";
 
 import { selectJestEnvironment } from "./jest.ts";
 
@@ -50,5 +50,34 @@ describe(selectJestEnvironment, () => {
 
 			expect(actual).toEqual(expect.any(Object));
 		});
+	});
+
+	describe("hooks", () => {
+		it.each([
+			["afterEach", mockAfterEach],
+			["beforeEach", mockBeforeEach],
+		] as const)(
+			"calls the %s callback when Jest's hook runs",
+			(hookName, mockHook) => {
+				Object.assign(globalThis, {
+					afterEach: mockAfterEach,
+					beforeEach: mockBeforeEach,
+					jest: mockJest,
+				});
+				const environment = selectJestEnvironment({ console: {} })!;
+				const callback = vi.fn();
+				const [[runHook]] = mockHook.mock.calls;
+
+				// Jest's hooks are registered before there's a callback to call
+				runHook();
+				environment[hookName](callback);
+
+				expect(callback).not.toHaveBeenCalled();
+
+				runHook();
+
+				expect(callback).toHaveBeenCalledTimes(1);
+			},
+		);
 	});
 });

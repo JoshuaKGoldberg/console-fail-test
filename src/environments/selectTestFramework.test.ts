@@ -105,4 +105,12 @@ describe(selectTestFramework, () => {
 
 		expect(actual).toBe(jest);
 	});
+
+	it("throws an error when no active framework is inferred", () => {
+		expect(() =>
+			selectTestFramework({ console: {} }),
+		).toThrowErrorMatchingInlineSnapshot(
+			`[Error: Could not auto-detect test environment; consider passing it directly to cft.]`,
+		);
+	});
 });

@@ -1,4 +1,4 @@
-import { describe, expect, test, vi } from "vitest";
+import { describe, expect, it, test, vi } from "vitest";
 
 import { selectJasmineEnvironment } from "./jasmine.ts";
 
@@ -38,5 +38,39 @@ describe(selectJasmineEnvironment, () => {
 				expect(actual).toEqual(expected);
 			},
 		);
+	});
+
+	describe("hooks", () => {
+		const selectEnvironment = () => {
+			Object.assign(globalThis, {
+				afterEach: mockAfterEach,
+				beforeEach: mockBeforeEach,
+				jasmine: mockJasmine,
+			});
+
+			return selectJasmineEnvironment({ console: {} })!;
+		};
+
+		it("passes the beforeEach callback to Jasmine", () => {
+			const callback = vi.fn();
+
+			selectEnvironment().beforeEach(callback);
+
+			expect(mockBeforeEach).toHaveBeenCalledWith(callback);
+		});
+
+		it("throws a complaint's error with a shortened stack in Jasmine's afterEach", () => {
+			const error = new Error("Oh no!");
+			const originalStack = error.stack!;
+
+			selectEnvironment().afterEach((hooks) => {
+				hooks!.reportComplaint!({ error, methodComplaints: [] });
+			});
+
+			expect(() => {
+				mockAfterEach.mock.calls[0][0]();
+			}).toThrow(error);
+			expect(error.stack).toBe(originalStack.slice("Oh no!".length));
+		});
 	});
 });
