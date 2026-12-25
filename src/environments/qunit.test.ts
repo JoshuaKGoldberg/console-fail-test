@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, test, vi } from "vitest";
 
-import { selectQUnitEnvironment } from "./qunit.js";
+import { selectQUnitEnvironment } from "./qunit.ts";
 
 type HookCallback = (assert: MockQUnitAssert) => void;
 
@@ -28,7 +28,7 @@ const stubGlobalQUnit = (value: unknown) => {
 	});
 };
 
-describe("selectQUnitEnvironment", () => {
+describe(selectQUnitEnvironment, () => {
 	afterEach(() => {
 		// @ts-expect-error -- QUnit is only defined on globalThis by these tests
 		delete globalThis.QUnit;
@@ -147,7 +147,7 @@ describe("selectQUnitEnvironment", () => {
 		});
 	});
 
-	describe("afterEach", () => {
+	describe(afterEach, () => {
 		it("calls the callback when the global afterEach hook runs", () => {
 			const qunit = createMockQUnit();
 			const environment = selectQUnitEnvironment({

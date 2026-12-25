@@ -1,6 +1,6 @@
 import { describe, expect, it, test, vi } from "vitest";
 
-import { selectNodeTapEnvironment } from "./nodeTap.js";
+import { selectNodeTapEnvironment } from "./nodeTap.ts";
 
 const mockNodeTapFramework = {
 	afterEach: vi.fn(),
@@ -11,7 +11,7 @@ const mockNodeTapFramework = {
 	pool: {},
 };
 
-describe("selectNodeTapEnvironment", () => {
+describe(selectNodeTapEnvironment, () => {
 	describe("isNodeTap", () => {
 		test.each([
 			[undefined, undefined],

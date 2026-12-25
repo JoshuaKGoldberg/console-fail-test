@@ -1,8 +1,8 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { createMethodCallComplaintReporter } from "./createMethodCallComplaintReporter.js";
+import { createMethodCallComplaintReporter } from "./createMethodCallComplaintReporter.ts";
 
-describe("createMethodCallComplaintReporter", () => {
+describe(createMethodCallComplaintReporter, () => {
 	it("does not fail when there are no method complaints", () => {
 		const fail = vi.fn();
 

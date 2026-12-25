@@ -1,3 +1,3 @@
-import { cft } from "./cft.js";
+import { cft } from "./cft.ts";
 
 cft();

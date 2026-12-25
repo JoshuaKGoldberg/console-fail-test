@@ -1,6 +1,6 @@
 import { afterEach, describe, expect, it, test, vi } from "vitest";
 
-import { selectNodeTestEnvironment } from "./nodeTest.js";
+import { selectNodeTestEnvironment } from "./nodeTest.ts";
 
 declare const process: {
 	getBuiltinModule(id: string): unknown;
@@ -47,7 +47,7 @@ const createHookCallbacks = (nodeTest = mockNodeTest) => {
 	};
 };
 
-describe("selectNodeTestEnvironment", () => {
+describe(selectNodeTestEnvironment, () => {
 	afterEach(() => {
 		vi.clearAllMocks();
 		vi.unstubAllEnvs();

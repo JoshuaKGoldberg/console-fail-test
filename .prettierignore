@@ -1,6 +1,6 @@
-.tap
 /.all-contributorsrc
 /.husky
+/_tmp_*
 /coverage
-/lib
+/dist
 /pnpm-lock.yaml

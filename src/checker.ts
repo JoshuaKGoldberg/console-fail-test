@@ -1,10 +1,10 @@
-import { filterAllowedCalls, isMethodFullyAllowed } from "./allowing.js";
-import { createComplaint } from "./complaining/index.js";
-import { consoleMethodNames } from "./console.js";
-import { TestFramework } from "./environments/testEnvironmentTypes.js";
-import { selectSpyFactory } from "./spies/selectSpyFactory.js";
-import { MethodSpy, SpyCallArgs } from "./spies/spyTypes.js";
-import { CftRequest } from "./types.js";
+import { filterAllowedCalls, isMethodFullyAllowed } from "./allowing.ts";
+import { createComplaint } from "./complaining/index.ts";
+import { consoleMethodNames } from "./console.ts";
+import { TestFramework } from "./environments/testEnvironmentTypes.ts";
+import { selectSpyFactory } from "./spies/selectSpyFactory.ts";
+import { MethodSpy, SpyCallArgs } from "./spies/spyTypes.ts";
+import { CftRequest } from "./types.ts";
 
 /**
  * Creates functions to spy on the console before a test and collect calls after it.

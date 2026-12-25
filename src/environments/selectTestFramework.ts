@@ -1,15 +1,15 @@
-import { CftRequest, SupportedTestFramework } from "../types.js";
-import { selectAvaEnvironment } from "./ava.js";
-import { selectJasmineEnvironment } from "./jasmine.js";
-import { selectJestEnvironment } from "./jest.js";
-import { selectLabEnvironment } from "./lab.js";
-import { selectMochaEnvironment } from "./mocha.js";
-import { selectNodeTapEnvironment } from "./nodeTap.js";
-import { selectNodeTestEnvironment } from "./nodeTest.js";
-import { selectQUnitEnvironment } from "./qunit.js";
-import { selectTapeEnvironment } from "./tape.js";
-import { TestFrameworkSelector } from "./testEnvironmentTypes.js";
-import { selectVitestEnvironment } from "./vitest.js";
+import { CftRequest, SupportedTestFramework } from "../types.ts";
+import { selectAvaEnvironment } from "./ava.ts";
+import { selectJasmineEnvironment } from "./jasmine.ts";
+import { selectJestEnvironment } from "./jest.ts";
+import { selectLabEnvironment } from "./lab.ts";
+import { selectMochaEnvironment } from "./mocha.ts";
+import { selectNodeTapEnvironment } from "./nodeTap.ts";
+import { selectNodeTestEnvironment } from "./nodeTest.ts";
+import { selectQUnitEnvironment } from "./qunit.ts";
+import { selectTapeEnvironment } from "./tape.ts";
+import { TestFrameworkSelector } from "./testEnvironmentTypes.ts";
+import { selectVitestEnvironment } from "./vitest.ts";
 
 const testEnvironmentsByName = new Map<
 	SupportedTestFramework,

@@ -1,5 +1,5 @@
-import { SpyCallArgs } from "../spies/spyTypes.js";
-import { formatComplaintCall } from "./formatComplaintCall.js";
+import { SpyCallArgs } from "../spies/spyTypes.ts";
+import { formatComplaintCall } from "./formatComplaintCall.ts";
 
 const lineThreshold = 3;
 

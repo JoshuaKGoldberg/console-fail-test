@@ -1,5 +1,5 @@
-import { SpyCallArgs } from "./spies/spyTypes.js";
-import { ConsoleMethodSetting } from "./types.js";
+import { SpyCallArgs } from "./spies/spyTypes.ts";
+import { ConsoleMethodSetting } from "./types.ts";
 
 const formatCallArgs = (args: SpyCallArgs) => args.map(String).join(" ");
 

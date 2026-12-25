@@ -1,3 +1,4 @@
+# eslint-disable yml/file-extension -- Dependabot expects this exact file name
 updates:
   - assignees:
       - JoshuaKGoldberg

@@ -24,16 +24,7 @@ export interface ConsoleMethodAllowSettings {
 export type ConsoleMethodSetting = boolean | ConsoleMethodAllowSettings;
 
 export type SupportedSpyLibrary =
-	| "fallback"
-	| "jasmine"
-	| "jest"
-	| "sinon"
-	| unknown;
+	"fallback" | "jasmine" | "jest" | "sinon" | unknown;
 
 export type SupportedTestFramework =
-	| "jasmine"
-	| "jest"
-	| "mocha"
-	| "node:test"
-	| "qunit"
-	| unknown;
+	"jasmine" | "jest" | "mocha" | "node:test" | "qunit" | unknown;

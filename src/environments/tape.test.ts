@@ -1,6 +1,6 @@
 import { describe, expect, it, test, vi } from "vitest";
 
-import { selectTapeEnvironment } from "./tape.js";
+import { selectTapeEnvironment } from "./tape.ts";
 
 interface MockTapeTest {
 	fail: ReturnType<typeof vi.fn>;
@@ -47,7 +47,7 @@ const pushTest = (
 	return tapeTest;
 };
 
-describe("selectTapeEnvironment", () => {
+describe(selectTapeEnvironment, () => {
 	describe("isTape", () => {
 		test.each([
 			[undefined, undefined],

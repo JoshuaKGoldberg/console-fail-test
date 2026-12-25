@@ -2,13 +2,28 @@
 	"dictionaries": ["npm", "node", "typescript"],
 	"ignorePaths": [
 		".all-contributorsrc",
-		".github",
+		"/_tmp_*",
 		"CHANGELOG.md",
 		"coverage",
-		"lib",
+		"dist",
 		"node_modules",
 		"pnpm-lock.yaml",
 		"test-results"
 	],
-	"words": ["prerun", "subtest", "subtests", "unstub"]
+	"words": [
+		"JoshuaKGoldberg",
+		"MatteoGabriele",
+		"agentscan",
+		"apexskier",
+		"mshick",
+		"octoguide",
+		"peakoss",
+		"prerun",
+		"stefanzweifel",
+		"subtest",
+		"subtests",
+		"unstub",
+		"zizmor",
+		"zizmorcore"
+	]
 }

@@ -1,4 +1,4 @@
-import { CftRequest } from "../types.js";
+import { CftRequest } from "../types.ts";
 
 export type SpyFactoryGetter = (request: CftRequest) => SpyFactory | undefined;
 

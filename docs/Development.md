@@ -34,7 +34,7 @@ If you use a test framework console-fail-test doesn't yet support:
 2. Add a new file under [`src/environments`](../src/environments) that exports a function matching `TestEnvironmentGetter`:
    - If the environment isn't provided and doesn't seem to exist, return `undefined`
    - If the environment is provided or does seem to exist, return an object with hooks to be called by [`cft.ts`](../src/cft.ts)
-3. Add that getter to `testEnvironmentsByName` and `detectableTestEnvironmentSelectors` in [`src/environments/selectTestEnvironment.ts`](../src/environments/selectTestEnvironment.ts)
+3. Add that getter to `testEnvironmentsByName` and `detectableTestEnvironmentSelectors` in [`src/environments/selectTestFramework.ts`](../src/environments/selectTestFramework.ts)
 
 The `TestFramework` object potentially returned by a test framework selector will be used by [`cft.ts`](../src/cft.ts) to hook into the test framework:
 
@@ -72,7 +72,7 @@ The `SpyFactorySelector` function potentially returned by a test framework selec
 It receives as parameters:
 
 1. `container`: An object whose method is to be spied on.
-This will practically always be `console`.
+   This will practically always be `console`.
    - Note that in future versions of console-fail-test, this may expand to include other objects.
 2. `methodName`: The key of the method to spy on, such as `"log"`.
 

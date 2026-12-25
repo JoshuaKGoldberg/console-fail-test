@@ -75,6 +75,5 @@
   ],
   "projectName": "console-fail-test",
   "projectOwner": "JoshuaKGoldberg",
-  "repoType": "github",
-  "commitConvention": "angular"
+  "repoType": "github"
 }

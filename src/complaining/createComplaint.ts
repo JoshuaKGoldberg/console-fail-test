@@ -1,6 +1,6 @@
-import { TestComplaint } from "../environments/testEnvironmentTypes.js";
-import { SpyCallArgs } from "../spies/spyTypes.js";
-import { formatMethodComplaint } from "./formatMethodComplaint.js";
+import { TestComplaint } from "../environments/testEnvironmentTypes.ts";
+import { SpyCallArgs } from "../spies/spyTypes.ts";
+import { formatMethodComplaint } from "./formatMethodComplaint.ts";
 
 export const createComplaint = (
 	methodsWithCalls: [keyof Console, SpyCallArgs[]][],

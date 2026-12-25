@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { formatComplaintCall } from "./formatComplaintCall.js";
+import { formatComplaintCall } from "./formatComplaintCall.ts";
 
-describe("formatComplaintCall", () => {
+describe(formatComplaintCall, () => {
 	it.each([
 		[[false], "false"],
 		[[true], "true"],

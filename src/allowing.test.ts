@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { filterAllowedCalls, isMethodFullyAllowed } from "./allowing.js";
+import { filterAllowedCalls, isMethodFullyAllowed } from "./allowing.ts";
 
-describe("isMethodFullyAllowed", () => {
+describe(isMethodFullyAllowed, () => {
 	it.each([
 		[undefined, false],
 		[false, false],
@@ -13,7 +13,7 @@ describe("isMethodFullyAllowed", () => {
 	});
 });
 
-describe("filterAllowedCalls", () => {
+describe(filterAllowedCalls, () => {
 	const calls = [["I know what I'm doing"], ["Unexpected!", 123]];
 
 	it("returns all calls when there is no setting", () => {

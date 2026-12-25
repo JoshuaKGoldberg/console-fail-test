@@ -1,5 +1,5 @@
-import { createMethodCallComplaintReporter } from "../complaining/index.js";
-import { TestFrameworkSelector } from "./testEnvironmentTypes.js";
+import { createMethodCallComplaintReporter } from "../complaining/index.ts";
+import { TestFrameworkSelector } from "./testEnvironmentTypes.ts";
 
 declare interface TapeHarness {
 	(...args: unknown[]): unknown;

@@ -1,6 +1,6 @@
 {
 	"name": "console-fail-test",
-	"version": "0.9.0",
+	"version": "0.10.0",
 	"description": "Gently fails test runs if the console was used during them. 📢",
 	"repository": {
 		"type": "git",
@@ -11,61 +11,64 @@
 		"name": "JoshuaKGoldberg",
 		"email": "npm@joshuakgoldberg.com"
 	},
+	"sideEffects": [
+		"./dist/setup.js"
+	],
 	"type": "module",
 	"exports": {
 		".": {
-			"types": "./lib/index.d.ts",
-			"default": "./lib/index.js"
+			"types": "./dist/index.d.ts",
+			"default": "./dist/index.js"
 		},
 		"./setup": {
-			"types": "./lib/setup.d.ts",
-			"default": "./lib/setup.js"
+			"types": "./dist/setup.d.ts",
+			"default": "./dist/setup.js"
 		}
 	},
-	"main": "lib/index.js",
+	"main": "./dist/index.js",
 	"files": [
-		"lib/"
+		"dist/"
 	],
 	"scripts": {
 		"build": "tsdown",
 		"format": "prettier .",
 		"lint": "eslint . --max-warnings 0",
 		"lint:knip": "knip",
-		"lint:packages": "pnpm dedupe --check",
+		"lint:knip:strict": "knip --strict",
 		"lint:spelling": "cspell \"**\" \".github/**/*\"",
 		"prepare": "husky",
 		"test": "vitest",
 		"tsc": "tsc"
 	},
-	"lint-staged": {
-		"*": "prettier --ignore-unknown --write"
-	},
 	"devDependencies": {
-		"@eslint-community/eslint-plugin-eslint-comments": "4.8.0",
+		"@eslint-community/eslint-plugin-eslint-comments": "4.8.1",
 		"@eslint/js": "10.0.1",
 		"@eslint/markdown": "9.1.0",
 		"@release-it/conventional-changelog": "12.0.0",
 		"@types/node": "26.6.5",
 		"@vitest/coverage-v8": "5.1.0",
-		"@vitest/eslint-plugin": "1.6.1",
+		"@vitest/eslint-plugin": "1.6.27",
+		"create-typescript-app": "2.94.0",
 		"cspell": "10.7.0",
 		"eslint": "10.17.0",
 		"eslint-plugin-jsdoc": "65.9.0",
-		"eslint-plugin-jsonc": "3.4.0",
+		"eslint-plugin-jsonc": "3.4.1",
+		"eslint-plugin-markdown-links": "0.11.0",
 		"eslint-plugin-n": "18.6.0",
-		"eslint-plugin-package-json": "0.88.0",
+		"eslint-plugin-package-json": "1.15.0",
 		"eslint-plugin-perfectionist": "5.14.0",
-		"eslint-plugin-regexp": "3.3.0",
+		"eslint-plugin-regexp": "3.3.1",
 		"eslint-plugin-yml": "3.10.0",
 		"husky": "9.1.7",
-		"jsonc-eslint-parser": "3.3.0",
-		"knip": "5.76.0",
-		"lint-staged": "17.7.0",
-		"prettier": "3.8.0",
+		"jiti": "2.7.0",
+		"knip": "6.58.0",
+		"prettier": "3.9.6",
 		"prettier-plugin-curly": "0.4.1",
 		"prettier-plugin-packagejson": "3.1.0",
-		"prettier-plugin-sentences-per-line": "0.2.0",
+		"prettier-plugin-padding-lines": "0.1.0",
+		"prettier-plugin-sentences-per-line": "0.2.4",
 		"prettier-plugin-sh": "0.20.0",
+		"pretty-quick": "4.2.2",
 		"release-it": "21.3.0",
 		"tsdown": "0.23.0",
 		"typescript": "6.0.2",

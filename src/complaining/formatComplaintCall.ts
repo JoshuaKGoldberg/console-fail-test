@@ -1,4 +1,4 @@
-import { SpyCallArgs } from "../spies/spyTypes.js";
+import { SpyCallArgs } from "../spies/spyTypes.ts";
 
 const formatComplaintLineArg = (arg: unknown) => {
 	try {

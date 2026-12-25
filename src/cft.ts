@@ -1,8 +1,8 @@
-import { createConsoleChecker } from "./checker.js";
-import { setDefaults } from "./defaults.js";
-import { selectTestFramework } from "./environments/selectTestFramework.js";
-import { TestComplaint } from "./environments/testEnvironmentTypes.js";
-import { CftRequest } from "./types.js";
+import { createConsoleChecker } from "./checker.ts";
+import { setDefaults } from "./defaults.ts";
+import { selectTestFramework } from "./environments/selectTestFramework.ts";
+import { TestComplaint } from "./environments/testEnvironmentTypes.ts";
+import { CftRequest } from "./types.ts";
 
 const defaultReportComplaint = ({ error }: TestComplaint) => {
 	throw error;

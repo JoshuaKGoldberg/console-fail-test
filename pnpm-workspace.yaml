@@ -1,5 +1,7 @@
 allowBuilds:
   "@parcel/watcher": false
   unrs-resolver: false
+minimumReleaseAgeExclude:
+  - create-typescript-app@2.94.0
 packages:
   - docs/examples/*

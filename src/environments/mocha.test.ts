@@ -1,6 +1,6 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { selectMochaEnvironment } from "./mocha.js";
+import { selectMochaEnvironment } from "./mocha.ts";
 
 declare const suites: [
 	{ afterEach: typeof mockAfterEach; beforeEach: typeof mockBeforeEach },
@@ -14,7 +14,7 @@ const mockBeforeEach = function (name: string, fn: () => void) {
 	suites[0].beforeEach(name, fn);
 };
 
-describe("selectMochaEnvironment", () => {
+describe(selectMochaEnvironment, () => {
 	describe("isMocha", () => {
 		test.each([
 			[undefined, undefined, undefined],

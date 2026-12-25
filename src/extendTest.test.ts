@@ -1,8 +1,8 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { extendTest } from "./extendTest.js";
+import { extendTest } from "./extendTest.ts";
 
-describe("extendTest", () => {
+describe(extendTest, () => {
 	test("adds an automatic consoleFailTest fixture", () => {
 		const extended = {};
 		const mockTest = { extend: vi.fn().mockReturnValue(extended) };

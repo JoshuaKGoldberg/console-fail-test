@@ -1,5 +1,6 @@
 .tap
-coverage
-lib
+/coverage
+/dist
+/node_modules
 node_modules
 test-results

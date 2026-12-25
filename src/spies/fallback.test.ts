@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { selectFallbackSpyFactory } from "./fallback.js";
+import { selectFallbackSpyFactory } from "./fallback.ts";
 
-describe("selectFallbackSpyFactory", () => {
+describe(selectFallbackSpyFactory, () => {
 	it("passes through a call to the original method", () => {
 		const container = {
 			key: (input: string) => `${input}-output`,
