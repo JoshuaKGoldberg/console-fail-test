@@ -1,4 +1,4 @@
-import { describe, expect, test, vi } from "vitest";
+import { describe, expect, it, test, vi } from "vitest";
 
 import { selectLabEnvironment } from "./lab.ts";
 
@@ -38,5 +38,30 @@ describe(selectLabEnvironment, () => {
 
 			expect(actual).toEqual(expected);
 		});
+	});
+
+	it("passes beforeEach through to lab", () => {
+		const environment = selectLabEnvironment({
+			console: {},
+			testFramework: mockLabFramework,
+		})!;
+
+		expect(environment.beforeEach).toBe(mockLabFramework.beforeEach);
+	});
+
+	it("throws a complaint's error in lab's afterEach", () => {
+		const environment = selectLabEnvironment({
+			console: {},
+			testFramework: mockLabFramework,
+		})!;
+		const error = new Error("Oh no!");
+
+		environment.afterEach((hooks) => {
+			hooks!.reportComplaint!({ error, methodComplaints: [] });
+		});
+
+		expect(() => {
+			mockLabFramework.afterEach.mock.calls[0][0]();
+		}).toThrow(error);
 	});
 });

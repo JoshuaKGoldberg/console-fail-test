@@ -74,4 +74,44 @@ describe(selectNodeTapEnvironment, () => {
 			);
 		});
 	});
+
+	describe.each(["afterEach", "beforeEach"] as const)(
+		"%s callbacks",
+		(hookName) => {
+			const setupHook = () => {
+				const testFramework = {
+					...mockNodeTapFramework,
+					afterEach: vi.fn(),
+					beforeEach: vi.fn(),
+				};
+				const callback = vi.fn();
+				const environment = selectNodeTapEnvironment({
+					console: {},
+					testFramework,
+				})!;
+
+				environment[hookName](callback);
+
+				return { callback, runHook: testFramework[hookName].mock.calls[0][0] };
+			};
+
+			it("calls node-tap's onFinish after the callback when it is a function", () => {
+				const { callback, runHook } = setupHook();
+				const onFinish = vi.fn();
+
+				runHook(onFinish);
+
+				expect(onFinish).toHaveBeenCalledTimes(1);
+				expect(callback).toHaveBeenCalledBefore(onFinish);
+			});
+
+			it("only calls the callback when node-tap passes a test", () => {
+				const { callback, runHook } = setupHook();
+
+				runHook({ name: "test" });
+
+				expect(callback).toHaveBeenCalledTimes(1);
+			});
+		},
+	);
 });

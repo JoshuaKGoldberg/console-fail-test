@@ -1,3 +1,4 @@
+import { getVitestGlobal } from "../vitestGlobal.ts";
 import { TestFrameworkSelector } from "./testEnvironmentTypes.ts";
 
 declare interface VitestModule {
@@ -5,14 +6,11 @@ declare interface VitestModule {
 	beforeEach: (callback: () => void) => void;
 }
 
-declare const __vitest_index__: undefined | VitestModule;
-
 export const selectVitestEnvironment: TestFrameworkSelector = () => {
-	if (typeof __vitest_index__ === "undefined") {
+	const vitest = getVitestGlobal() as undefined | VitestModule;
+	if (vitest === undefined) {
 		return undefined;
 	}
-
-	const vitest = __vitest_index__;
 
 	let afterEachCallback: (() => void) | undefined;
 	let beforeEachCallback: (() => void) | undefined;

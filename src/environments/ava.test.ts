@@ -1,4 +1,4 @@
-import { describe, expect, test, vi } from "vitest";
+import { describe, expect, it, test, vi } from "vitest";
 
 import { selectAvaEnvironment } from "./ava.ts";
 
@@ -45,5 +45,27 @@ describe(selectAvaEnvironment, () => {
 
 			expect(actual).toEqual(expected);
 		});
+	});
+
+	it("passes beforeEach through to AVA", () => {
+		const environment = selectAvaEnvironment({
+			console: {},
+			testFramework: mockAva,
+		})!;
+
+		expect(environment.beforeEach).toBe(mockAva.beforeEach);
+	});
+
+	it("calls the afterEach callback without AVA's test context", () => {
+		const environment = selectAvaEnvironment({
+			console: {},
+			testFramework: mockAva,
+		})!;
+		const callback = vi.fn();
+
+		environment.afterEach(callback);
+		mockAva.afterEach.mock.calls[0][0]({ title: "AVA test context" });
+
+		expect(callback.mock.calls).toEqual([[]]);
 	});
 });

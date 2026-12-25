@@ -1,3 +1,4 @@
+import { getVitestGlobal } from "../vitestGlobal.ts";
 import { SpyCallArgs, SpyFactory, SpyFactoryGetter } from "./spyTypes.ts";
 
 declare interface ViSpy {
@@ -16,8 +17,6 @@ declare interface Vitest {
 		spyOn(container: unknown, methodName: string): ViSpy;
 	};
 }
-
-declare const __vitest_index__: undefined | Vitest;
 
 const isVitestModule = (spyLibrary: unknown): spyLibrary is Vitest => {
 	return (
@@ -53,11 +52,9 @@ export const selectVitestSpyFactory: SpyFactoryGetter = ({ spyLibrary }) => {
 		return createVitestSpyFactory(spyLibrary);
 	}
 
-	if (
-		typeof __vitest_index__ !== "undefined" &&
-		isVitestModule(__vitest_index__)
-	) {
-		return createVitestSpyFactory(__vitest_index__);
+	const vitest = getVitestGlobal();
+	if (isVitestModule(vitest)) {
+		return createVitestSpyFactory(vitest);
 	}
 
 	return undefined;
