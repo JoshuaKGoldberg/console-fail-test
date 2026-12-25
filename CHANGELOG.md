@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.11.0](https://github.com/JoshuaKGoldberg/console-fail-test/compare/0.9.0...0.11.0) (2026-12-25)
+
+### Features
+
+- add extendTest for Playwright and Vitest fixtures ([#1337](https://github.com/JoshuaKGoldberg/console-fail-test/issues/1337)) ([03ba986](https://github.com/JoshuaKGoldberg/console-fail-test/commit/03ba986293e6fbbc182ca731b87614df894551be)), closes [#198](https://github.com/JoshuaKGoldberg/console-fail-test/issues/198)
+- allow patterns of console messages per method ([#1360](https://github.com/JoshuaKGoldberg/console-fail-test/issues/1360)) ([62b1c9b](https://github.com/JoshuaKGoldberg/console-fail-test/commit/62b1c9b71f75260c95b25567489330b7915e3265)), closes [#36](https://github.com/JoshuaKGoldberg/console-fail-test/issues/36)
+
+### Bug Fixes
+
+- bump to create-typescript-app@2.94.0 ([#1443](https://github.com/JoshuaKGoldberg/console-fail-test/issues/1443)) ([803532d](https://github.com/JoshuaKGoldberg/console-fail-test/commit/803532d237c30dbe298f05c6f9513c3fc5d08d19)), references [JoshuaKGoldberg/create-typescript-app#2908](https://github.com/JoshuaKGoldberg/create-typescript-app/issues/2908)
+
 ## [0.10.0](https://github.com/JoshuaKGoldberg/console-fail-test/compare/0.9.0...0.10.0) (2026-10-06)
 
 ### Features
