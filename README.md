@@ -257,26 +257,6 @@ See the _Documentation_ link for each supported framework for how to set up cons
         </a>
       </td>
     </tr>
-    <tr>
-      <td>Cypress</td>
-      <td>⚙️</td>
-      <td></td>
-      <td>
-        <a href="https://github.com/JoshuaKGoldberg/console-fail-test/issues/199">
-          <code>/issues/199</code>
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td>TestCafe</td>
-      <td>⚙️</td>
-      <td></td>
-      <td>
-        <a href="https://github.com/JoshuaKGoldberg/console-fail-test/issues/15">
-          <code>/issues/15</code>
-        </a>
-      </td>
-    </tr>
   </tbody>
 </table>
 
