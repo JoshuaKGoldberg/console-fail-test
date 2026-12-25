@@ -249,26 +249,26 @@ importers:
         specifier: 6.58.0
         version: 6.58.0
       prettier:
-        specifier: 3.9.6
-        version: 3.9.6
+        specifier: 3.10.3
+        version: 3.10.3
       prettier-plugin-curly:
         specifier: 0.4.1
-        version: 0.4.1(prettier@3.9.6)
+        version: 0.4.1(prettier@3.10.3)
       prettier-plugin-packagejson:
         specifier: 3.1.0
-        version: 3.1.0(prettier@3.9.6)
+        version: 3.1.0(prettier@3.10.3)
       prettier-plugin-padding-lines:
         specifier: 0.1.0
-        version: 0.1.0(prettier@3.9.6)
+        version: 0.1.0(prettier@3.10.3)
       prettier-plugin-sentences-per-line:
         specifier: 0.2.4
-        version: 0.2.4(prettier@3.9.6)
+        version: 0.2.4(prettier@3.10.3)
       prettier-plugin-sh:
         specifier: 0.20.0
-        version: 0.20.0(prettier@3.9.6)
+        version: 0.20.0(prettier@3.10.3)
       pretty-quick:
         specifier: 4.2.2
-        version: 4.2.2(prettier@3.9.6)
+        version: 4.2.2(prettier@3.10.3)
       release-it:
         specifier: 21.3.0
         version: 21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@8.1.1)
@@ -6098,8 +6098,8 @@ packages:
     peerDependencies:
       prettier: ^3.6.0
 
-  prettier@3.9.6:
-    resolution: {integrity: sha512-OpN0zzVdiaiAhxpuuj5efpIS4sY9j7bY6uR5mnj5yPzGkdkjNKSJeUThPb60Jw29QuAZgA4o+/iB49kFiaBX6g==}
+  prettier@3.10.3:
+    resolution: {integrity: sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==}
     engines: {node: '>=14'}
     hasBin: true
 
@@ -9026,10 +9026,10 @@ snapshots:
     dependencies:
       playwright: 1.66.1
 
-  '@prettier/sync@0.6.1(prettier@3.9.6)':
+  '@prettier/sync@0.6.1(prettier@3.10.3)':
     dependencies:
       make-synchronized: 0.8.0
-      prettier: 3.9.6
+      prettier: 3.10.3
 
   '@quansync/fs@1.1.0':
     dependencies:
@@ -10592,7 +10592,7 @@ snapshots:
 
   create-typescript-app@2.94.0(bingo-systems@0.10.2)(supports-color@8.1.1)(typescript@6.0.2):
     dependencies:
-      '@prettier/sync': 0.6.1(prettier@3.9.6)
+      '@prettier/sync': 0.6.1(prettier@3.10.3)
       '@typescript-eslint/typescript-estree': 8.77.0(supports-color@8.1.1)(typescript@6.0.2)
       all-contributors-types: 0.1.0
       bingo: 0.18.2
@@ -10617,7 +10617,7 @@ snapshots:
       object-strings-deep: 0.1.3
       parse-author: 2.0.0
       parse-package-name: 1.0.0
-      prettier: 3.9.6
+      prettier: 3.10.3
       remove-dependencies: 0.1.3
       remove-undefined-objects: 9.0.2
       semver: 7.8.6
@@ -13841,32 +13841,32 @@ snapshots:
 
   prelude-ls@1.2.1: {}
 
-  prettier-plugin-curly@0.4.1(prettier@3.9.6):
+  prettier-plugin-curly@0.4.1(prettier@3.10.3):
     dependencies:
-      prettier: 3.9.6
+      prettier: 3.10.3
 
-  prettier-plugin-packagejson@3.1.0(prettier@3.9.6):
+  prettier-plugin-packagejson@3.1.0(prettier@3.10.3):
     dependencies:
       sort-package-json: 4.2.0
     optionalDependencies:
-      prettier: 3.9.6
+      prettier: 3.10.3
 
-  prettier-plugin-padding-lines@0.1.0(prettier@3.9.6):
+  prettier-plugin-padding-lines@0.1.0(prettier@3.10.3):
     dependencies:
-      prettier: 3.9.6
+      prettier: 3.10.3
 
-  prettier-plugin-sentences-per-line@0.2.4(prettier@3.9.6):
+  prettier-plugin-sentences-per-line@0.2.4(prettier@3.10.3):
     dependencies:
-      prettier: 3.9.6
+      prettier: 3.10.3
       sentences-per-line: 0.5.6
 
-  prettier-plugin-sh@0.20.0(prettier@3.9.6):
+  prettier-plugin-sh@0.20.0(prettier@3.10.3):
     dependencies:
       '@reteps/dockerfmt': 0.5.4
-      prettier: 3.9.6
+      prettier: 3.10.3
       sh-syntax: 0.7.0
 
-  prettier@3.9.6: {}
+  prettier@3.10.3: {}
 
   pretty-format@30.5.1:
     dependencies:
@@ -13879,14 +13879,14 @@ snapshots:
     dependencies:
       parse-ms: 4.0.0
 
-  pretty-quick@4.2.2(prettier@3.9.6):
+  pretty-quick@4.2.2(prettier@3.10.3):
     dependencies:
       '@pkgr/core': 0.2.10
       ignore: 7.0.18
       mri: 1.2.0
       picocolors: 1.1.1
       picomatch: 4.0.7
-      prettier: 3.9.6
+      prettier: 3.10.3
       tinyexec: 0.3.2
       tslib: 2.9.1
 
