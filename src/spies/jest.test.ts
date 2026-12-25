@@ -1,8 +1,8 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { selectJestSpyFactory } from "./jest.js";
+import { selectJestSpyFactory } from "./jest.ts";
 
-describe("selectJestSpyFactory", () => {
+describe(selectJestSpyFactory, () => {
 	describe("spyLibrary", () => {
 		test.each([
 			[undefined, undefined],

@@ -1,12 +1,12 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { selectJasmineEnvironment } from "./jasmine.js";
+import { selectJasmineEnvironment } from "./jasmine.ts";
 
 const mockAfterEach = vi.fn();
 const mockBeforeEach = vi.fn();
 const mockJasmine = { Spec: {} };
 
-describe("selectJasmineEnvironment", () => {
+describe(selectJasmineEnvironment, () => {
 	describe("isJasmine", () => {
 		test.each([
 			[undefined, undefined, undefined, undefined],

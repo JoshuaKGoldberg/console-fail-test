@@ -1,6 +1,6 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { selectLabEnvironment } from "./lab.js";
+import { selectLabEnvironment } from "./lab.ts";
 
 const mockLabFramework = {
 	_current: { tests: [] },
@@ -9,7 +9,7 @@ const mockLabFramework = {
 	experiment: vi.fn(),
 };
 
-describe("selectLabEnvironment", () => {
+describe(selectLabEnvironment, () => {
 	describe("isLab", () => {
 		test.each([
 			[undefined, undefined],

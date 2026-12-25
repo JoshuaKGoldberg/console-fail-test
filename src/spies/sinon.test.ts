@@ -1,8 +1,8 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { selectSinonSpyFactory } from "./sinon.js";
+import { selectSinonSpyFactory } from "./sinon.ts";
 
-describe("selectSinonSpyFactory", () => {
+describe(selectSinonSpyFactory, () => {
 	describe("spyLibrary", () => {
 		test.each([
 			[undefined, undefined],

@@ -1,2 +1,2 @@
-export { cft } from "./cft.js";
-export { extendTest } from "./extendTest.js";
+export { cft } from "./cft.ts";
+export { extendTest } from "./extendTest.ts";

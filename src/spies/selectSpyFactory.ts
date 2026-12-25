@@ -1,10 +1,10 @@
-import { CftRequest, SupportedSpyLibrary } from "../types.js";
-import { selectFallbackSpyFactory } from "./fallback.js";
-import { selectJasmineSpyFactory } from "./jasmine.js";
-import { selectJestSpyFactory } from "./jest.js";
-import { selectSinonSpyFactory } from "./sinon.js";
-import { SpyFactoryGetter as SpyFactorySelector } from "./spyTypes.js";
-import { selectVitestSpyFactory } from "./vitest.js";
+import { CftRequest, SupportedSpyLibrary } from "../types.ts";
+import { selectFallbackSpyFactory } from "./fallback.ts";
+import { selectJasmineSpyFactory } from "./jasmine.ts";
+import { selectJestSpyFactory } from "./jest.ts";
+import { selectSinonSpyFactory } from "./sinon.ts";
+import { SpyFactoryGetter as SpyFactorySelector } from "./spyTypes.ts";
+import { selectVitestSpyFactory } from "./vitest.ts";
 
 const spyFactoriesByName = new Map<SupportedSpyLibrary, SpyFactorySelector>([
 	["fallback", selectFallbackSpyFactory],

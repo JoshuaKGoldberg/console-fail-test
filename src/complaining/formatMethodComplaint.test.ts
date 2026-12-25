@@ -1,8 +1,8 @@
 import { describe, expect, test } from "vitest";
 
-import { formatMethodComplaint } from "./formatMethodComplaint.js";
+import { formatMethodComplaint } from "./formatMethodComplaint.ts";
 
-describe("formatMethodComplaint", () => {
+describe(formatMethodComplaint, () => {
 	test("one single-line complaint", () => {
 		const actual = formatMethodComplaint(["log", [["abc"]]]);
 

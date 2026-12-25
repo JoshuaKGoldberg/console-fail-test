@@ -1,4 +1,4 @@
-import { SpyCallArgs, SpyFactory, SpyFactoryGetter } from "./spyTypes.js";
+import { SpyCallArgs, SpyFactory, SpyFactoryGetter } from "./spyTypes.ts";
 
 declare interface Sinon {
 	spy(callback: Function): SinonSpy;

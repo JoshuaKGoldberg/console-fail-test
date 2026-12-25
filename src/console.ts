@@ -1,4 +1,4 @@
-import { ConsoleSettings } from "./types.js";
+import { ConsoleSettings } from "./types.ts";
 
 const isValidMemberName = (methodName: string) =>
 	!methodName.startsWith("_") && methodName[0].toLowerCase() === methodName[0];

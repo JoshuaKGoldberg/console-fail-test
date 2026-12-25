@@ -1,5 +1,5 @@
-import { TestComplaint } from "../environments/testEnvironmentTypes.js";
-import { formatComplaintCall } from "./formatComplaintCall.js";
+import { TestComplaint } from "../environments/testEnvironmentTypes.ts";
+import { formatComplaintCall } from "./formatComplaintCall.ts";
 
 /**
  * Creates a complaint reporter that reports a separate failure per console method call.

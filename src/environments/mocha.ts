@@ -1,4 +1,4 @@
-import { TestFrameworkSelector } from "./testEnvironmentTypes.js";
+import { TestFrameworkSelector } from "./testEnvironmentTypes.ts";
 
 declare const afterEach: (callback: (this: Mocha) => void) => void;
 declare const beforeEach: (callback: (this: Mocha) => void) => void;

@@ -1,5 +1,5 @@
-import { SpyCallArgs } from "../spies/spyTypes.js";
-import { CftRequest } from "../types.js";
+import { SpyCallArgs } from "../spies/spyTypes.ts";
+import { CftRequest } from "../types.ts";
 
 export interface SpyCallsAndName {
 	methodCalls: SpyCallArgs[];

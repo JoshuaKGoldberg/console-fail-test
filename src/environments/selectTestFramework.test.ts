@@ -1,18 +1,18 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { selectTestFramework } from "./selectTestFramework.js";
+import { selectTestFramework } from "./selectTestFramework.ts";
 
-vi.mock("./jasmine.js", () => ({
+vi.mock("./jasmine.ts", () => ({
 	selectJasmineEnvironment: () => undefined,
 }));
 
-vi.mock("./vitest.js", () => ({
+vi.mock("./vitest.ts", () => ({
 	selectVitestEnvironment: () => undefined,
 }));
 
 const mockSelectJestEnvironment = vi.fn();
 
-vi.mock("./jest.js", () => ({
+vi.mock("./jest.ts", () => ({
 	get selectJestEnvironment() {
 		return () => mockSelectJestEnvironment();
 	},
@@ -20,7 +20,7 @@ vi.mock("./jest.js", () => ({
 
 const mockSelectNodeTestEnvironment = vi.fn();
 
-vi.mock("./nodeTest.js", () => ({
+vi.mock("./nodeTest.ts", () => ({
 	get selectNodeTestEnvironment() {
 		return () => mockSelectNodeTestEnvironment();
 	},
@@ -28,13 +28,13 @@ vi.mock("./nodeTest.js", () => ({
 
 const mockSelectQUnitEnvironment = vi.fn();
 
-vi.mock("./qunit.js", () => ({
+vi.mock("./qunit.ts", () => ({
 	get selectQUnitEnvironment() {
 		return () => mockSelectQUnitEnvironment();
 	},
 }));
 
-describe("selectTestFramework", () => {
+describe(selectTestFramework, () => {
 	it("throws an error when given testFramework name that does not exist", () => {
 		expect(() =>
 			selectTestFramework({

@@ -1,4 +1,4 @@
-import { SpyCallArgs, SpyFactory } from "./spyTypes.js";
+import { SpyCallArgs, SpyFactory } from "./spyTypes.ts";
 
 export const selectFallbackSpyFactory =
 	(): SpyFactory => (container: any, methodName: string) => {

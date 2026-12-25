@@ -1,6 +1,6 @@
-import { createConsoleChecker } from "./checker.js";
-import { setDefaults } from "./defaults.js";
-import { CftRequest } from "./types.js";
+import { createConsoleChecker } from "./checker.ts";
+import { setDefaults } from "./defaults.ts";
+import { CftRequest } from "./types.ts";
 
 /**
  * A test function whose extend method creates fixtures, as in Playwright and Vitest.

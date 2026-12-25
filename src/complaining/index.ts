@@ -1,2 +1,2 @@
-export { createComplaint } from "./createComplaint.js";
-export { createMethodCallComplaintReporter } from "./createMethodCallComplaintReporter.js";
+export { createComplaint } from "./createComplaint.ts";
+export { createMethodCallComplaintReporter } from "./createMethodCallComplaintReporter.ts";

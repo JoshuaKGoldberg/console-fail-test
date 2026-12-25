@@ -1,4 +1,4 @@
-import { CftRequest } from "./types.js";
+import { CftRequest } from "./types.ts";
 
 const defaults = {
 	console: {},

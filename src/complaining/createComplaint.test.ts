@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 
-import { createComplaint } from "./createComplaint.js";
+import { createComplaint } from "./createComplaint.ts";
 
-describe("createComplaint", () => {
+describe(createComplaint, () => {
 	it("returns an error with the formatted method complaints", () => {
 		const methodCalls = [["abc", "def"]];
 		const methodName = "log";

@@ -1,6 +1,6 @@
 import { describe, expect, test, vi } from "vitest";
 
-import { selectAvaEnvironment } from "./ava.js";
+import { selectAvaEnvironment } from "./ava.ts";
 
 const mockAva = {
 	afterEach: vi.fn(),
@@ -12,7 +12,7 @@ const mockAva = {
 	serial: vi.fn(),
 };
 
-describe("selectAvaEnvironment", () => {
+describe(selectAvaEnvironment, () => {
 	describe("isAva", () => {
 		test.each([
 			[undefined, undefined],

@@ -1,9 +1,12 @@
+# eslint-disable yml/file-extension -- Dependabot expects this exact file name
 updates:
   - assignees:
       - JoshuaKGoldberg
     commit-message:
       include: scope
       prefix: build
+    cooldown:
+      default-days: 7
     directory: /
     labels:
       - dependencies

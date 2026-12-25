@@ -1,4 +1,4 @@
-import { TestFrameworkSelector } from "./testEnvironmentTypes.js";
+import { TestFrameworkSelector } from "./testEnvironmentTypes.ts";
 
 declare interface Lab {
 	_current: {

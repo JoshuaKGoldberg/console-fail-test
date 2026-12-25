@@ -1,22 +1,22 @@
 import { describe, expect, it, vi } from "vitest";
 
-import { selectSpyFactory } from "./selectSpyFactory.js";
+import { selectSpyFactory } from "./selectSpyFactory.ts";
 
-vi.mock("./jasmine.js", () => ({
+vi.mock("./jasmine.ts", () => ({
 	selectJasmineSpyFactory: () => undefined,
 }));
 
-vi.mock("./jest.js", () => ({
+vi.mock("./jest.ts", () => ({
 	selectJestSpyFactory: () => undefined,
 }));
 
-vi.mock("./vitest.js", () => ({
+vi.mock("./vitest.ts", () => ({
 	selectVitestSpyFactory: () => undefined,
 }));
 
 const mockSelectFallbackSpyFactory = vi.fn();
 
-vi.mock("./fallback.js", () => ({
+vi.mock("./fallback.ts", () => ({
 	get selectFallbackSpyFactory() {
 		return () => mockSelectFallbackSpyFactory();
 	},
@@ -24,13 +24,13 @@ vi.mock("./fallback.js", () => ({
 
 const mockSelectSinonSpyFactory = vi.fn();
 
-vi.mock("./sinon.js", () => ({
+vi.mock("./sinon.ts", () => ({
 	get selectSinonSpyFactory() {
 		return () => mockSelectSinonSpyFactory();
 	},
 }));
 
-describe("selectSpyFactory", () => {
+describe(selectSpyFactory, () => {
 	it("throws an error when given spyLibrary name that does not exist", () => {
 		expect(() =>
 			selectSpyFactory({
