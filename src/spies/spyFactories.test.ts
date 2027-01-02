@@ -60,16 +60,17 @@ describe("spy factories", () => {
 	});
 
 	describe(selectVitestSpyFactory, () => {
-		test("when spyLibrary is a Vitest module, uses it to create spies", () => {
-			const fn = vi.fn(() => vi.fn());
-			const spyFactory = selectVitestSpyFactory({
+		test("when spyLibrary is a Vitest module, creates spies that keep calls after mocks are cleared", () => {
+			const container = createContainer();
+			const spy = selectVitestSpyFactory({
 				console: {},
-				spyLibrary: { vi: { fn, spyOn: vi.fn() } },
-			})!;
+				spyLibrary: { vi: { spyOn: vi.fn() } },
+			})!(container, "key");
 
-			spyFactory(createContainer(), "key");
+			container.key("abc");
+			vi.clearAllMocks();
 
-			expect(fn).toHaveBeenCalledTimes(1);
+			expect(spy.getCalls()).toEqual([["abc"]]);
 		});
 
 		test.each([[undefined], [{}], [{ vi: {} }]])(

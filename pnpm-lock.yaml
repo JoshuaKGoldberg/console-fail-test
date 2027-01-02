@@ -196,16 +196,16 @@ importers:
         version: 9.1.0(supports-color@8.1.1)
       '@release-it/conventional-changelog':
         specifier: 12.0.0
-        version: 12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(release-it@21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@8.1.1))
+        version: 12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(release-it@21.3.0(@types/node@26.6.5)(magicast@0.6.1)(supports-color@8.1.1))
       '@types/node':
         specifier: 26.6.5
         version: 26.6.5
       '@vitest/coverage-v8':
-        specifier: 5.1.0
-        version: 5.1.0(vitest@5.1.0)
+        specifier: https://pkg.pr.new/@vitest/coverage-v8@8c3a33b
+        version: https://pkg.pr.new/@vitest/coverage-v8@8c3a33b(vitest@https://pkg.pr.new/vitest@8c3a33b)
       '@vitest/eslint-plugin':
         specifier: 1.6.27
-        version: 1.6.27(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)(vitest@5.1.0)
+        version: 1.6.27(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)(vitest@https://pkg.pr.new/vitest@8c3a33b)
       create-typescript-app:
         specifier: 2.94.2
         version: 2.94.2(bingo-systems@0.10.2)(supports-color@8.1.1)(typescript@6.0.2)
@@ -271,7 +271,7 @@ importers:
         version: 4.2.2(prettier@3.10.3)
       release-it:
         specifier: 21.3.0
-        version: 21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@8.1.1)
+        version: 21.3.0(@types/node@26.6.5)(magicast@0.6.1)(supports-color@8.1.1)
       tsdown:
         specifier: 0.23.0
         version: 0.23.0(oxc-resolver@11.25.0)(typescript@6.0.2)
@@ -282,8 +282,8 @@ importers:
         specifier: 8.77.0
         version: 8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)
       vitest:
-        specifier: 5.1.0
-        version: 5.1.0(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: https://pkg.pr.new/vitest@8c3a33b
+        version: https://pkg.pr.new/vitest@8c3a33b(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
 
   docs/examples/ava:
     devDependencies:
@@ -406,7 +406,7 @@ importers:
         version: link:../../..
       vitest:
         specifier: ^4.0.0
-        version: 4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
 
   docs/examples/vitest-extend:
     devDependencies:
@@ -415,7 +415,7 @@ importers:
         version: link:../../..
       vitest:
         specifier: ^4.0.0
-        version: 4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
 
   docs/examples/vitest-setup:
     devDependencies:
@@ -424,7 +424,7 @@ importers:
         version: link:../../..
       vitest:
         specifier: ^4.0.0
-        version: 4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+        version: 4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
 
 packages:
 
@@ -2741,17 +2741,19 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  '@vitest/coverage-v8@5.1.0':
-    resolution: {integrity: sha512-OY9aShBQG5KOIw2zCo9fDoCHI9RHliNHJ//nM7m6jGg41Hyke9JOGWmeMlK74xYErsxMoK8mIB3gAeEyFVA7LA==}
+  '@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b':
+    resolution: {integrity: sha512-dWxta2MY01DtA0jaSTVqekvZTvS403BFO7//DrtMH1eVtRKrtt/Jne30mjUUHhOw4V0sjKdm7pCqANyoObvpXQ==, tarball: https://pkg.pr.new/@vitest/coverage-v8@8c3a33b}
+    version: 5.2.0-beta.3
     peerDependencies:
-      '@vitest/browser': 5.1.0
-      vitest: 5.1.0
+      '@vitest/browser': 5.2.0-beta.3
+      vitest: 5.2.0-beta.3
     peerDependenciesMeta:
       '@vitest/browser':
         optional: true
 
   '@vitest/eslint-plugin@1.6.27':
     resolution: {integrity: sha512-X1RCAfwbatG4GFbJ/1PIHP9MSZMt0JJThqbYID+vS4L783k6QGlLPe421wQE8dHXuGCcenVLsydiM4qzsYWxhg==}
+    version: 1.6.27
     engines: {node: '>=18'}
     peerDependencies:
       '@typescript-eslint/eslint-plugin': '*'
@@ -2788,8 +2790,9 @@ packages:
       vite:
         optional: true
 
-  '@vitest/mocker@5.1.0':
-    resolution: {integrity: sha512-5umB9/jlWcqVS6fsrFmv5Gdnpu6wAUio/lEOwAmvB7v+lFo/IW2B9FhAD0p19GCULTgMzLCdUmuCDCnAzWgppQ==}
+  '@vitest/mocker@https://pkg.pr.new/vitest-dev/vitest/@vitest/mocker@8c3a33b':
+    resolution: {integrity: sha512-tTzJJQA3XVz4TN9Mqe23PAQQhZsuYK3fcLjRN79TcEmZq2qWKpK3yRpycc2xzMJ8UpSXwzZChAV7hKnGbVx14A==, tarball: https://pkg.pr.new/vitest-dev/vitest/@vitest/mocker@8c3a33b}
+    version: 5.2.0-beta.3
     peerDependencies:
       msw: ^2.4.9 || ^3.0.0
       vite: ^6.0.0 || ^7.0.0 || ^8.0.0
@@ -2811,8 +2814,9 @@ packages:
   '@vitest/spy@4.1.12':
     resolution: {integrity: sha512-RGq9x4JNGNTZHEJxvN0oSiJjeSCExm0n2gZKKJZHY9cX5AVA6M7VJILBT3ZJ/tJ/0J9uWT7fETV9/btoi//vSg==}
 
-  '@vitest/spy@5.1.0':
-    resolution: {integrity: sha512-2DPO5OMHWKrBngC+fCmTQqemNF0gidRhp3lxbBmRhW+M1XJrfgPpqNqWVevXtn2f2ufD5ZaR1B6B641aAlcX5A==}
+  '@vitest/spy@https://pkg.pr.new/vitest-dev/vitest/@vitest/spy@8c3a33b':
+    resolution: {integrity: sha512-JJk3OysxeNY6f32t0QHTlndiCr1ptIJn85Vf8spEFB5BCTxV0t4CxreFSsGuMr4YhZaxxHMl6Ljbv+8jW0scKw==, tarball: https://pkg.pr.new/vitest-dev/vitest/@vitest/spy@8c3a33b}
+    version: 5.2.0-beta.3
 
   '@vitest/utils@4.1.12':
     resolution: {integrity: sha512-Q3awXrwOfEV+qc3WmO5ONyE0yO7Q1gQ9/oyHxGLZ/pl7N3NO/ZztqQwKLuwMkV+CA1JYSIeO3gkHnRDIo4AVaA==}
@@ -3810,6 +3814,9 @@ packages:
 
   es-module-lexer@2.3.2:
     resolution: {integrity: sha512-poHGpORABojJJucnV9KbOavETW8lBVnphkW77ER5/BQ5Fz7oXSoCNek7IH3vR5nRjdsEz926ibFYX8KtLQmdyw==}
+
+  es-module-lexer@3.0.6:
+    resolution: {integrity: sha512-dxejjGGOnn4W1HOwgTTXHJS6aFcjtxe78wgC5RqzukY/OtlU7xkXmWN0EwNfYvMO1obVaWVrghLsyqm8ego/qw==}
 
   es-object-atoms@1.1.2:
     resolution: {integrity: sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw==}
@@ -5268,8 +5275,8 @@ packages:
   magic-string@1.5.3:
     resolution: {integrity: sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==}
 
-  magicast@0.5.5:
-    resolution: {integrity: sha512-UicdXN8zQ3JHlxVq+28afMXPr1z7WNY6+7EJnzTdQWkTAlMLF5fNCCKxJHBQwGaNGR11581EiQmQzx73+MvszA==}
+  magicast@0.6.1:
+    resolution: {integrity: sha512-uTTZ40FV8O0T4dD1njGLpAG4LktEF+b8tTM0lwa/FrK1gVelYiiVlUya4FK/gcMxdYjhJ8a0lkuBuyKPZHLr2A==}
 
   make-dir@4.0.0:
     resolution: {integrity: sha512-hXdUTZYIVOt1Ex//jAQi+wTZZpUpwBj/0QsOzqegb3rGMMeJiSEu5xLHnYfBrRV4RH2+OCSOO95Is/7x1WJ4bw==}
@@ -7095,6 +7102,7 @@ packages:
 
   vitest@4.1.12:
     resolution: {integrity: sha512-5eWdz2yb3ajxWF3C8C4TjkXl7FGm3n2E/VlazALrQHzK7nYMSGFnCZto0bbPNl77AwkOZVLk0YnBAejUu0NiWA==}
+    version: 4.1.12
     engines: {node: ^20.0.0 || ^22.0.0 || >=24.0.0}
     hasBin: true
     peerDependencies:
@@ -7134,20 +7142,21 @@ packages:
       jsdom:
         optional: true
 
-  vitest@5.1.0:
-    resolution: {integrity: sha512-MzmNFnrwa8v8lF1bLxw3UJ4EREwVOVb75VqJZmUDRjJ6EluK/x9th7qTbaeDk41WxE1GxWqmTXcdsfobfH5sOA==}
+  vitest@https://pkg.pr.new/vitest@8c3a33b:
+    resolution: {integrity: sha512-zBwwMzNvrUJ4pKSSTixlBQOgxp5M7OzjYR3FBntsV/4HMS75yObF6akcwAuaUTeK7DMXRCDi0etYILC9E52IEg==, tarball: https://pkg.pr.new/vitest@8c3a33b}
+    version: 5.2.0-beta.3
     engines: {node: ^22.12.0 || ^24.0.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
       '@edge-runtime/vm': '*'
       '@opentelemetry/api': ^1.9.0
       '@types/node': ^22.0.0 || >=24.0.0
-      '@vitest/browser-playwright': 5.1.0
-      '@vitest/browser-preview': 5.1.0
+      '@vitest/browser-playwright': 5.2.0-beta.3
+      '@vitest/browser-preview': 5.2.0-beta.3
       '@vitest/browser-webdriverio': ^5.0.0-beta.5 || >=5.0.0
-      '@vitest/coverage-istanbul': 5.1.0
-      '@vitest/coverage-v8': 5.1.0
-      '@vitest/ui': 5.1.0
+      '@vitest/coverage-istanbul': 5.2.0-beta.3
+      '@vitest/coverage-v8': 5.2.0-beta.3
+      '@vitest/ui': 5.2.0-beta.3
       happy-dom: '*'
       jsdom: '*'
       vite: ^6.4.0 || ^7.0.0 || ^8.0.0
@@ -9031,7 +9040,7 @@ snapshots:
     dependencies:
       quansync: 1.0.0
 
-  '@release-it/conventional-changelog@12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(release-it@21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@8.1.1))':
+  '@release-it/conventional-changelog@12.0.0(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)(release-it@21.3.0(@types/node@26.6.5)(magicast@0.6.1)(supports-color@8.1.1))':
     dependencies:
       '@conventional-changelog/git-client': 3.2.1(conventional-commits-filter@6.0.1)(conventional-commits-parser@7.1.6)
       concat-stream: 2.0.0
@@ -9039,7 +9048,7 @@ snapshots:
       conventional-changelog-angular: 9.4.3
       conventional-changelog-conventionalcommits: 10.4.3
       conventional-recommended-bump: 12.1.1
-      release-it: 21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@8.1.1)
+      release-it: 21.3.0(@types/node@26.6.5)(magicast@0.6.1)(supports-color@8.1.1)
       semver: 7.8.6
     transitivePeerDependencies:
       - conventional-commits-filter
@@ -9828,19 +9837,19 @@ snapshots:
       - rollup
       - supports-color
 
-  '@vitest/coverage-v8@5.1.0(vitest@5.1.0)':
+  '@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b(vitest@https://pkg.pr.new/vitest@8c3a33b)':
     dependencies:
       '@bcoe/v8-coverage': 1.0.2
       '@vitest/istanbul-lib-coverage': 2.2.0
       '@vitest/istanbul-lib-report': 2.2.0
       ast-v8-to-istanbul: 1.1.1
-      magicast: 0.5.5
+      magicast: 0.6.1
       obug: 3.0.0
       std-env: 4.3.0
       tinyrainbow: 3.2.1
-      vitest: 5.1.0(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: https://pkg.pr.new/vitest@8c3a33b(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
 
-  '@vitest/eslint-plugin@1.6.27(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)(vitest@5.1.0)':
+  '@vitest/eslint-plugin@1.6.27(@typescript-eslint/eslint-plugin@8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)(vitest@https://pkg.pr.new/vitest@8c3a33b)':
     dependencies:
       '@typescript-eslint/scope-manager': 8.77.0
       '@typescript-eslint/utils': 8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)
@@ -9848,7 +9857,7 @@ snapshots:
     optionalDependencies:
       '@typescript-eslint/eslint-plugin': 8.77.0(@typescript-eslint/parser@8.77.0(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2))(eslint@10.17.0(jiti@2.7.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.2)
       typescript: 6.0.2
-      vitest: 5.1.0(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      vitest: https://pkg.pr.new/vitest@8c3a33b(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
     transitivePeerDependencies:
       - '@typescript/native'
       - supports-color
@@ -9877,10 +9886,10 @@ snapshots:
     optionalDependencies:
       vite: 8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)
 
-  '@vitest/mocker@5.1.0(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))':
+  '@vitest/mocker@https://pkg.pr.new/vitest-dev/vitest/@vitest/mocker@8c3a33b(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))':
     dependencies:
       '@jridgewell/trace-mapping': 0.3.31
-      '@vitest/spy': 5.1.0
+      '@vitest/spy': https://pkg.pr.new/vitest-dev/vitest/@vitest/spy@8c3a33b
       estree-walker: 3.0.3
       magic-string: 1.5.3
     optionalDependencies:
@@ -9904,7 +9913,7 @@ snapshots:
 
   '@vitest/spy@4.1.12': {}
 
-  '@vitest/spy@5.1.0': {}
+  '@vitest/spy@https://pkg.pr.new/vitest-dev/vitest/@vitest/spy@8c3a33b': {}
 
   '@vitest/utils@4.1.12':
     dependencies:
@@ -10294,7 +10303,7 @@ snapshots:
     dependencies:
       run-applescript: 7.1.0
 
-  c12@3.3.4(magicast@0.5.5):
+  c12@3.3.4(magicast@0.6.1):
     dependencies:
       chokidar: 5.0.0
       confbox: 0.2.4
@@ -10309,7 +10318,7 @@ snapshots:
       pkg-types: 2.4.0
       rc9: 3.1.0
     optionalDependencies:
-      magicast: 0.5.5
+      magicast: 0.6.1
 
   c8@12.0.0:
     dependencies:
@@ -11040,6 +11049,8 @@ snapshots:
       stop-iteration-iterator: 1.1.0
 
   es-module-lexer@2.3.2: {}
+
+  es-module-lexer@3.0.6: {}
 
   es-object-atoms@1.1.2:
     dependencies:
@@ -12749,7 +12760,7 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
-  magicast@0.5.5:
+  magicast@0.6.1:
     dependencies:
       '@babel/parser': 7.29.21
       '@babel/types': 7.29.20
@@ -14041,13 +14052,13 @@ snapshots:
 
   reghex@3.0.2: {}
 
-  release-it@21.3.0(@types/node@26.6.5)(magicast@0.5.5)(supports-color@8.1.1):
+  release-it@21.3.0(@types/node@26.6.5)(magicast@0.6.1)(supports-color@8.1.1):
     dependencies:
       '@inquirer/prompts': 8.8.2(@types/node@26.6.5)
       '@octokit/rest': 22.0.1
       '@phun-ky/typeof': 2.0.3
       async-retry: 1.3.3
-      c12: 3.3.4(magicast@0.5.5)
+      c12: 3.3.4(magicast@0.6.1)
       ci-info: 4.5.0
       defu: 6.1.7
       eta: 4.6.1
@@ -14992,7 +15003,7 @@ snapshots:
       napi-windows-process-start-time: 0.1.0
       yaml: 2.9.1
 
-  vitest@4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)):
+  vitest@4.1.12(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
       '@vitest/mocker': 4.1.12(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
@@ -15016,16 +15027,16 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.5
-      '@vitest/coverage-v8': 5.1.0(vitest@5.1.0)
+      '@vitest/coverage-v8': https://pkg.pr.new/@vitest/coverage-v8@8c3a33b(vitest@https://pkg.pr.new/vitest@8c3a33b)
     transitivePeerDependencies:
       - msw
 
-  vitest@5.1.0(@types/node@26.6.5)(@vitest/coverage-v8@5.1.0)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)):
+  vitest@https://pkg.pr.new/vitest@8c3a33b(@types/node@26.6.5)(@vitest/coverage-v8@https://pkg.pr.new/@vitest/coverage-v8@8c3a33b)(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
-      '@vitest/mocker': 5.1.0(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
+      '@vitest/mocker': https://pkg.pr.new/vitest-dev/vitest/@vitest/mocker@8c3a33b(vite@8.4.6(@types/node@26.6.5)(jiti@2.7.0)(yaml@2.9.1))
       chai: 6.3.0
-      es-module-lexer: 2.3.2
+      es-module-lexer: 3.0.6
       expect-type: 1.4.0
       magic-string: 1.5.3
       obug: 3.0.0
@@ -15038,7 +15049,7 @@ snapshots:
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.5
-      '@vitest/coverage-v8': 5.1.0(vitest@5.1.0)
+      '@vitest/coverage-v8': https://pkg.pr.new/@vitest/coverage-v8@8c3a33b(vitest@https://pkg.pr.new/vitest@8c3a33b)
     transitivePeerDependencies:
       - msw
 
