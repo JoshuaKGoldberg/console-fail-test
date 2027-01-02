@@ -45,8 +45,14 @@ export const test = extendTest(base);
 
 Then import `test` from that file in your tests.
 
+## Concurrent Tests
+
+console-fail-test checks [concurrent tests](https://vitest.dev/api/test#test-concurrent) in Vitest 5.2 and later on Node.js 24 and later.
+Vitest tracks which test is running across `await`s there, so each console call is reported by the test that made it.
+
+In older versions of Vitest or Node.js, and in [Browser Mode](https://vitest.dev/guide/browser), console-fail-test fails concurrent tests with an error asking to run them sequentially.
+
 ## Spies
 
-Global `console` methods will be replaced by `vi.fn()` spies.
-You can inspect them at runtime as usual per vitest spies.
-See vitest's [mock functions docs](https://vitest.dev/guide/mocking.html#functions).
+Global `console` methods are replaced with functions that record their calls for the running test.
+Mock-clearing options such as `clearMocks` and `vi.clearAllMocks()` do not erase these records.
